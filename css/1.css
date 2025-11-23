@@ -1,0 +1,12 @@
+.par{
+    color: blueviolet;
+    font-size: 1.2rem;
+    font-style: italic;
+}
+h1{
+    font-size: 2rem;
+    color: rgb(255, 132, 0);
+}
+body{
+    background-color: burlywood;
+}
